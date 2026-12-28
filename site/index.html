@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="星铁助手是 DeepSeek Harness 的非官方玩家插件。查看亚服活动倒计时、核对国际服战绩，在本机规划队伍与跃迁预算。">
+<title>星铁助手 · DeepSeek Harness 玩家插件</title>
+<style>
+*{box-sizing:border-box}html{background:#0a101e;color:#f4f6ff;scroll-padding-top:2rem}body{margin:0;font:16px/1.75 system-ui,'PingFang SC','Microsoft Yahei',sans-serif;background:radial-gradient(ellipse 48% 32% at 77% 18%,#162b51,transparent),linear-gradient(180deg,#0b1325,transparent 54%)}
+:root{--mint:#82f3d2;--fog:#b0bfd6;--line:#a3bde532;--mono:ui-monospace,Consolas,monospace}a{color:inherit;text-underline-offset:5px}a:hover{color:var(--mint)}a:focus-visible,summary:focus-visible{outline:3px solid var(--mint);outline-offset:5px}nav,main,footer{width:min(1110px,89%);margin:auto}nav,.brand,.actions,footer,.row{display:flex;align-items:center;gap:24px}nav,footer{justify-content:space-between;padding:23px 0;border-bottom:1px solid var(--line);font-size:14px}nav a,.actions a{text-decoration:none}.brand{gap:10px;font-size:20px;letter-spacing:.04em;font-weight:700}.brand svg{width:38px}nav .row{color:#d7e1fa}
+.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:clamp(54px,6vw,96px) 0;gap:10px}.label,small{font:600 12px/1.6 var(--mono);letter-spacing:.12em;color:var(--mint)}.label:before{content:'';display:inline-block;width:25px;border-top:1px solid;vertical-align:middle;margin-right:10px}h1,h2,h3,p,figure{margin:0}h1{font-size:clamp(40px,5.3vw,70px);line-height:1.2;letter-spacing:-.04em;margin:22px 0}h1 span{color:var(--mint)}p{color:var(--fog);text-wrap:pretty}.hero p{max-width:29em;font-size:clamp(16px,1.48vw,18px)}.actions{margin:32px 0 15px;flex-wrap:wrap;gap:16px 26px}.cta{display:inline-flex;align-items:center;gap:18px;padding:13px 23px;color:#071c23;background:var(--mint);font-weight:700;border-radius:8px}.cta:hover{background:#bdffe9;color:#071c23}.actions a+a{border-bottom:1px solid var(--line)}.meta{font-size:13px;color:var(--fog)}figure svg{display:block;width:100%;height:auto}section+section{border-top:1px solid var(--line);padding:64px 0}h2{font-size:clamp(27px,3vw,38px);line-height:1.35;margin:10px 0 20px;letter-spacing:-.02em}h3{font-size:19px;margin-bottom:7px}.catalog{display:grid;grid-template-columns:repeat(3,1fr);gap:36px 45px;margin-top:36px}.catalog article{border-top:1px solid var(--line);padding-top:16px}.catalog small{float:right;margin-top:7px;color:#a0bafa}.catalog p,.install p{font-size:15px}.question{margin-top:38px;border-left:3px solid #8ba7ff;background:#789aff10;padding:18px 24px}.question p{margin-top:5px;color:#e0e9ff}.install{display:grid;grid-template-columns:2fr 3fr;gap:48px}.box{min-width:0;border:1px solid var(--line);border-radius:16px;background:#111d33;padding:clamp(20px,3vw,34px)}code{display:block;font:14px/1.7 var(--mono);overflow-wrap:anywhere;user-select:all;color:#e1eaff;margin:10px 0 18px}.box p{color:#d6e2f8}details{margin-top:19px;border-top:1px solid var(--line);padding-top:15px}summary{cursor:pointer;color:var(--mint);font-size:14px}details code{margin-bottom:0}.privacy{display:grid;grid-template-columns:2fr 3fr;gap:48px}.privacy p+p{margin-top:12px}footer{border-top:1px solid var(--line);border-bottom:0;color:var(--fog);padding:28px 0 44px;flex-wrap:wrap}
+@media(max-width:850px){.hero{grid-template-columns:1fr 44%}.catalog{grid-template-columns:repeat(2,1fr);gap:26px}.install,.privacy{gap:25px;grid-template-columns:1fr}section+section{padding:44px 0}}
+@media(max-width:670px){.hero,.catalog{grid-template-columns:1fr}.hero{padding-bottom:22px;gap:8px}.hero figure{width:min(100%,390px);margin:auto}nav .row{gap:17px}nav .row a:first-child{display:none}.brand{font-size:17px;gap:5px}nav{padding:14px 0;gap:8px}h1{font-size:clamp(37px,10vw,56px)}.actions{font-size:15px;gap:18px}.cta{padding:12px 15px;gap:10px}footer{gap:10px}.catalog{gap:20px}.privacy{gap:0}.question{padding:15px 18px}}
+</style>
+</head>
+<body>
+<nav aria-label="主导航">
+  <a class="brand" href="#home"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M18 4 21.6 14.4 31 18 21.6 21.6 18 32 14.4 21.6 5 18 14.4 14.4Z" fill="#8ba7ff"/><path d="M10.7 17.9C2.5 27.5 9.7 28 21 20.8S33 6 22.8 11.4" stroke="#82f3d2" stroke-width="2.3" fill="none" stroke-linecap="round"/></svg>星铁助手</a>
+  <div class="row"><a href="#features">功能</a><a href="#install">安装与更新</a><a href="#privacy">隐私</a></div>
+</nav>
+<main id="home">
+  <section class="hero">
+    <div>
+      <div class="label">DSH PLUGIN &nbsp; / &nbsp; V1.1.0</div>
+      <h1>看清这一期，<br><span>算好下一抽。</span></h1>
+      <p>在 DeepSeek Harness 侧栏查看《崩坏：星穹铁道》国际服公告和亚服倒计时。打完高难对照上期战绩，抽卡前算算还差多少专票。</p>
+      <div class="actions"><a class="cta" href="__DOWNLOAD__">下载星铁助手 <svg width="19" height="19" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 1v12m-5-5 5 5 5-5M2 13v5h16v-5"/></svg></a><a href="#install">在 DSH 中安装 ↘</a><a target="_top" href="__GITHUB__">GitHub 源码 ↗</a></div>
+      <div class="meta">Windows 桌面端 · 已适配 DSH 0.4.0-rc.1</div>
+    </div>
+    <figure aria-hidden="true">
+      <svg viewBox="0 0 520 440" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <radialGradient id="sky"><stop stop-color="#698bf8" stop-opacity=".43"/><stop offset="1" stop-color="#33518e" stop-opacity="0"/></radialGradient>
+          <radialGradient id="planet" cx="22%" cy="12%" r="92%"><stop stop-color="#bbfff0"/><stop offset=".25" stop-color="#6f9cf4"/><stop offset=".6" stop-color="#3855a5"/><stop offset="1" stop-color="#101c36"/></radialGradient>
+          <linearGradient id="trail"><stop stop-color="#82f3d2" stop-opacity="0"/><stop offset=".7" stop-color="#82f3d2"/><stop offset="1" stop-color="#fcfffc"/></linearGradient>
+          <pattern id="stars" width="119" height="131" patternUnits="userSpaceOnUse"><circle cx="11" cy="20" r="1.4" fill="#dfe9fc"/><circle cx="62" cy="93" r=".9" fill="#9cbffa"/><circle cx="109" cy="48" r="1" fill="#83e8dc"/><circle cx="30" cy="64" r=".6" fill="white"/></pattern>
+          <path id="spark" d="M0-17 3-4 15 0 3 4 0 17-3 4-15 0-3-4Z"/>
+        </defs>
+        <circle cx="260" cy="220" r="219" fill="url(#sky)"/><rect x="16" y="18" width="486" height="395" fill="url(#stars)" opacity=".65"/>
+        <g transform="translate(263 221) rotate(-26)">
+          <g fill="none" stroke="#a6c4ff" stroke-opacity=".32"><circle r="180" stroke-dasharray="1 8" stroke-width="3"/><circle r="165"/><circle r="128" stroke-dasharray="4 7"/><ellipse rx="252" ry="62"/><ellipse rx="217" ry="110" transform="rotate(69)"/><path d="M-191 0H191M0-191V191" stroke-opacity=".2"/></g>
+          <circle r="102" fill="url(#planet)" stroke="#baf2ff" stroke-opacity=".48"/>
+          <path d="M-76-68Q-5-25 78-66M-95-39Q7 15 97-32M-89 46Q-3 91 97 30" fill="none" stroke="#daf5ff" stroke-opacity=".12" stroke-width="6"/>
+          <path d="M-246-14C-302 73 87 101 232 24Q254 11 252 0" fill="none" stroke="url(#trail)" stroke-width="4"/>
+          <path d="M-248-10C-277 69 118 81 233 20" fill="none" stroke="#9dfff2" stroke-width="1" opacity=".85"/>
+          <circle cx="-165" r="6" fill="#c6dcff"/><circle cy="165" r="8" fill="#81f0dc"/><circle cx="165" r="3" fill="#95edff"/>
+        </g>
+        <g fill="#f6fffa"><use href="#spark" transform="translate(489 111) scale(1.25)"/><use href="#spark" transform="translate(126 76) scale(.68)"/><use href="#spark" transform="translate(413 321) scale(.5)"/></g>
+        <path d="M116 293H81L44 256H17M335 369H382L405 392H497" fill="none" stroke="#82f3d2" opacity=".58"/>
+        <g fill="#a5f9e2" font-family="monospace" font-size="13" letter-spacing="1"><text x="18" y="245">ASIA</text><text x="410" y="383">UTC +08</text></g>
+      </svg>
+    </figure>
+  </section>
+  <section id="features">
+    <div class="label">01 &nbsp; / &nbsp; FEATURES</div><h2>今天上线，先看哪一页？</h2>
+    <div class="catalog">
+      <article><small>01</small><h3>总览</h3><p>查看上次同步时的开拓力、日常进度与高难星数。选一个历史日期，看看角色和装备有了哪些变化。</p></article>
+      <article><small>02</small><h3>每日情报</h3><p>按亚服时间查看活动和高难截止日期。官方公告与未经证实的社区消息分开展示，点标题即可核对原文。</p></article>
+      <article><small>03</small><h3>兑换码</h3><p>对照公开码表和本机兑换记录，找到还没试过的码。复制后自行兑换，有效性以官方反馈为准。</p></article>
+      <article><small>04</small><h3>角色</h3><p>用角色名、别名或光锥搜索。展开角色面板，逐件核对已装备遗器的主词条和副词条。</p></article>
+      <article><small>05</small><h3>配队</h3><p>排好三支队伍，检查角色重复、缺位和限时协助。切换玩法时，看看哪些队员需要换下。</p></article>
+      <article><small>06</small><h3>跃迁计划</h3><p>手填星琼、专票和垫抽，分别计算角色与光锥的抽取概率和保底预算。模型估算仅供参考。</p></article>
+    </div>
+    <aside class="question"><small>在 DSH 对话里试试</small><p>“接下来两天，亚服有哪些活动快结束了？帮我附上官方公告。”</p></aside>
+  </section>
+  <section class="install" id="install">
+    <div><div class="label">02 &nbsp; / &nbsp; GET STARTED</div><h2>安装与更新</h2><p>安装后，从 DSH 左侧栏打开「星铁助手」。查看公开情报无需登录游戏账号。</p><br><p>要同步个人战绩，请先安装 PowerShell 7，在本机 ego 浏览器登录国际服 HoYoLAB，并切换至英文电脑版战绩页，再点「同步战绩」。</p></div>
+    <div class="box"><small>V1.1.0 &nbsp; / &nbsp; 安装包直链</small><code dir="ltr">__DOWNLOAD__</code><p>__INSTALL__</p><details><summary>展开查看 SHA-256 校验值</summary><code dir="ltr">__SHA256__</code></details></div>
+  </section>
+  <section class="privacy" id="privacy">
+    <div><div class="label">03 &nbsp; / &nbsp; PRIVACY</div><h2>哪些数据会离开本机？</h2></div>
+    <div><p>战绩快照、配队和已保存的预算存放在本机。同步时插件读取浏览器已登录的战绩页面，不保存账号密码、Cookie 或登录令牌。</p><p>更新情报会访问公开网站。在 DSH 中请 AI 查询时，相关结果会进入当前模型的对话上下文。导出的快照含有个人战绩，分享前请核对内容。</p><p>插件不代抽、不代付、不代领兑换奖励。活动时间与卡池规则以游戏内公告为准。</p></div>
+  </section>
+</main>
+<footer><span>星铁助手 · 玩家独立开发，与 HoYoverse 无关</span><a target="_top" href="https://app.zephinity.xyz/#">感谢 Zephinity 提供托管服务 ↗</a></footer>
+</body>
+</html>

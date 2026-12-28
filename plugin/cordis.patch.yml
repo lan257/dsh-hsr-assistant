@@ -1,0 +1,4 @@
+- insert:
+    - id: hsr-assistant
+      name: '@local/hsr-assistant'
+      config: {}
